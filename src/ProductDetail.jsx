@@ -1,6 +1,7 @@
 import React, { useContext } from 'react'
 import { useParams } from 'react-router-dom'
 import { AppContext } from './Context'
+import StarRating from './StarRating'
 
 const ProductDetail = () => {
     const{product}=useContext(AppContext)
@@ -18,6 +19,7 @@ const ProductDetail = () => {
                     <h2>Weight: {curElm.weight}</h2>
                     <h2>Type: {curElm.types.map((type)=> type.type.name).join(', ')} </h2>
                     <h2>Abilities: {curElm.abilities.map((curAbilities)=> curAbilities.ability.name).join(', ')}</h2>
+                    <StarRating/>
                 </div>
             )
             }

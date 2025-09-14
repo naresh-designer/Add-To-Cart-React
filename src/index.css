@@ -73,7 +73,9 @@ header{
 
 ul{
   display: flex;
-  justify-content: flex;
+  justify-content: start;
+  margin:0px;
+  padding:0px;
 }
 ul li{
   list-style: none;
@@ -107,4 +109,12 @@ ul li a{
 .card__container{
   background-color: #eaeaeaff;
   padding: 10px;
+}
+.star li{
+  margin:0 5px;
+  cursor:pointer;
+}
+
+.active{
+  color:hotPink;
 }
